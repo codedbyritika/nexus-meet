@@ -23,7 +23,7 @@ export default function Landing(){
                 <div className="navlist">
                     <p 
                     onClick={()=>{
-                       router("/nufdb345fn45fs") 
+                       router("/randomfd2i23345fn45fs") 
                     }}>
                         Join as Guest</p>
                     <p onClick={()=>{
